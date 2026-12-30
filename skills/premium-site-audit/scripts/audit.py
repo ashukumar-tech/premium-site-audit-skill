@@ -13,16 +13,21 @@ CHECKS = {
     "tabular numbers": r"tabular-nums",
     "empty state": r"empty[-_ ]?state|EmptyState|no results",
 }
-EXT = {".html", ".css", ".scss", ".js", ".jsx", ".ts", ".tsx", ".vue", ".svelte", ".astro"}
-SKIP = {"node_modules", ".git", "dist", "build", ".next"}
+EXT = {".html", ".css", ".scss", ".js", ".jsx", ".ts", ".tsx", ".vue", ".svelte", ".astro", ".mjs", ".cjs"}
+SKIP = {"node_modules", ".git", "dist", "build", ".next", "out", "coverage", ".turbo"}
 
 def main():
     root = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".")
+    if not root.exists():
+        sys.exit(f"Path not found: {root}")
     paths = [root] if root.is_file() else root.rglob("*")
-    files = [p for p in paths if p.suffix in EXT and not SKIP & set(p.parts) and p.is_file()]
+    files = [
+        p for p in paths
+        if p.suffix.lower() in EXT and not SKIP.intersection(p.parts) and p.is_file()
+    ]
     if not files:
         sys.exit("No web source files found.")
-    text = "\n".join(p.read_text(errors="ignore") for p in files)
+    text = "\n".join(p.read_text(encoding="utf-8", errors="ignore") for p in files)
     found = 0
     for name, rx in CHECKS.items():
         ok = bool(re.search(rx, text, re.I))

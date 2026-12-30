@@ -1,0 +1,20 @@
+# Premium Site Audit Skill
+
+> Agent-agnostic `SKILL.md` + zero-dependency Python scanner (`audit.py`) that audits websites across 12 interaction areas (scored `/24`) and applies clean, accessible micro-interactions without changing brand colors, content, or layout.
+
+- Repository: https://github.com/ashukumar-tech/premium-site-audit-skill
+- Author: Ashu Kumar / ARNZO™ (https://arnzo.com)
+- License: MIT
+
+## Files
+- [README.md](README.md): Overview, 12-point rubric, quick start, FAQ
+- [skills/premium-site-audit/SKILL.md](skills/premium-site-audit/SKILL.md): Audit, timing, fix, and verification workflow
+- [skills/premium-site-audit/references/patterns.md](skills/premium-site-audit/references/patterns.md): CSS/JS interaction snippets
+- [skills/premium-site-audit/scripts/audit.py](skills/premium-site-audit/scripts/audit.py): First-pass static UI/a11y hint scanner
+
+## Related ARNZO Open-Source Agent Skills
+- https://github.com/ashukumar-tech/universal-video-skill
+- https://github.com/ashukumar-tech/universal-horror-reel-skill
+- https://github.com/ashukumar-tech/universal-game-skill
+- https://github.com/ashukumar-tech/antigravity-unlimited-kit
+- https://github.com/ashukumar-tech/universal-seo-skill
