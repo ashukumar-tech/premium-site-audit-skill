@@ -1,5 +1,7 @@
 # Premium Site Audit Skill
 
+> **NEW — Forno 3D Scroll + 4-Layer Exploded View Update:** Check out [`skills/forno-3d-exploded-scroll/`](skills/forno-3d-exploded-scroll/) for a complete 6-step luxury food/product landing page skill, single-file interactive starter (`starter/forno-pizza-website.html`), and 4 transparent WebP exploded layers. **[Star this repo](https://github.com/ashukumar-tech/premium-site-audit-skill) for weekly ₹5L UI redesign skills.**
+
 > **Turn generic, cheap-feeling, or AI-generated websites into crisp, tactile, premium UIs** — a portable `SKILL.md` workflow that audits any web app across **12 interaction areas (scored /24)**, runs a fast static code pass (`audit.py`), and applies purposeful, accessible micro-interactions without changing your brand, colors, or layout.
 
 <p align="center">
