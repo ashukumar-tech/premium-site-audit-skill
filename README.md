@@ -1,6 +1,14 @@
 # Premium Site Audit Skill
 
-> **NEW — Forno 3D Scroll + 4-Layer Exploded View Update:** Check out [`skills/forno-3d-exploded-scroll/`](skills/forno-3d-exploded-scroll/) for a complete 6-step luxury food/product landing page skill, single-file interactive starter (`starter/forno-pizza-website.html`), and 4 transparent WebP exploded layers. **[Star this repo](https://github.com/ashukumar-tech/premium-site-audit-skill) for weekly ₹5L UI redesign skills.**
+> **NEW — 3D Luxury UI Redesign Skills Suite:** Now includes **Chai 8-Button Luxury System**, **Forno 3D Pizza + 4-Layer Exploded View** ([`skills/forno-3d-exploded-scroll/`](skills/forno-3d-exploded-scroll/)), and **Mori 3D Matcha-Strawberry Latte** ([`skills/mori-3d-matcha-scroll/`](skills/mori-3d-matcha-scroll/)). **[Star this repo](https://github.com/ashukumar-tech/premium-site-audit-skill) for weekly ₹5L UI redesign skills.**
+
+## Included Skill Modules
+
+| Module | What It Builds | Folder |
+| :--- | :--- | :--- |
+| **12-Point Premium Site Audit & Chai 8-Buttons** | Audits any UI across 12 tactile interaction areas (`/24`), plus 8-button specular/conic/glass/morph system | [`skills/premium-site-audit/`](skills/premium-site-audit/) |
+| **Forno 3D Pizza + 4-Layer Exploded View** | Tuscan terracotta `#EBB58C` stage, 360° orbit drag, scroll glide, curved SVG ribbon, 4 transparent WebP exploded layers & emerald CTA morph | [`skills/forno-3d-exploded-scroll/`](skills/forno-3d-exploded-scroll/) |
+| **Mori 3D Matcha-Strawberry Latte** | Fixed Three.js ACESFilmic PBR WebGL canvas, 360° orbit handle, 2×2 sprite parallax props, 4-pose scroll glide, curved SVG ribbon & botanical sage `#B6D8A8` stage | [`skills/mori-3d-matcha-scroll/`](skills/mori-3d-matcha-scroll/) |
 
 > **Turn generic, cheap-feeling, or AI-generated websites into crisp, tactile, premium UIs** — a portable `SKILL.md` workflow that audits any web app across **12 interaction areas (scored /24)**, runs a fast static code pass (`audit.py`), and applies purposeful, accessible micro-interactions without changing your brand, colors, or layout.
 
